@@ -1,16 +1,64 @@
-# skillup_academy
+# 📱 SkillUp Academy – Flutter Learning App
 
-A new Flutter project.
+## 🚀 Overview
+SkillUp Academy is a modern mobile learning application built using **Flutter**, based on a high-fidelity Figma prototype.
 
-## Getting Started
+The app focuses on providing a clean UI, smooth user experience, and real-world features such as course tracking, notifications, and personalized user activity.
 
-This project is a starting point for a Flutter application.
+---
 
-A few resources to get you started if this is your first Flutter project:
+## 🎯 Features
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+### 🔐 Authentication
+- Login & Signup UI
+- Form validation
+- Auto-login using SharedPreferences
+- Logout functionality
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### 🏠 Home Dashboard
+- Personalized greeting (user name)
+- Summary cards (Assignments, Total Courses)
+- Today's classes
+- Navigation to calendar
+
+### 📚 Courses
+- Course listing
+- Category filtering
+- Progress tracking
+- Completed / In-progress status
+- Favourite system ❤️
+
+### 🔍 Search
+- Search by title, category, instructor
+- Category chips
+- Real-time filtering
+
+### 📅 Calendar
+- Weekly class schedule
+- Interactive cards
+- Click → Course Detail
+- Visual progress indicators
+
+### 🔔 Notifications
+- Course updates (unread indicators)
+- Activity system (favourite added/removed)
+- Clear notifications option
+
+### 👤 Account
+- Edit profile (name/email)
+- Dark mode toggle
+- Favourite courses list
+- Local user data storage
+
+---
+
+## 🧠 Tech Stack
+
+- **Flutter** (UI Framework)
+- **Dart**
+- **SharedPreferences** (Local storage)
+- **Material UI**
+
+---
+
+## 🏗️ Project Structure
