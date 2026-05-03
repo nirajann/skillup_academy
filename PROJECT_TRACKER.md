@@ -57,3 +57,18 @@ This file records all development progress for Assessment 4 report and GitHub do
 - Implemented course search functionality
 - Implemented category filter functionality
 - Implemented course detail screen with data passing
+- Added splash screen with app logo and loading state
+- Added auto-login using SharedPreferences
+- Added saved email and password autofill
+- Added show/hide password feature
+- Added logout flow
+- Rebuilt splash screen with premium logo, loading animation, fade transition, and auto-login check
+- Rebuilt onboarding screen with Figma-style dark background, premium icon hero, CTA buttons, and study-plan introduction
+- Rebuilt login screen with premium Figma-style UI
+- Added saved email/password auto-fill
+- Added show/hide password toggle
+- Added login validation
+- Rebuilt signup screen with name, email, password, terms checkbox, and validation
+- Signup now saves user data and redirects to dashboard
+- Rebuilt notifications screen with Figma-style dark message cards and tab header
+- Rebuilt account screen with saved user data, premium profile card, account actions, and working logout
